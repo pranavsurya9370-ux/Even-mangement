@@ -1,0 +1,12 @@
+# Ignore heavy folders when building Docker image
+frontend/node_modules
+backend/venv
+backend/instance
+backend/uploads/*
+!backend/uploads/.gitkeep
+__pycache__
+*.pyc
+.env
+frontend/.env
+backend/.env
+.git
